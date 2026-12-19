@@ -22,7 +22,7 @@ const expenses = [{
     date : "2026-12-17"
 }]
 
-console.log(expenses.length);
+//console.log(expenses.length);
 
 const addExpense = function(expense){
     expenses.push(expense);
@@ -38,9 +38,20 @@ const exp = {
 
 addExpense(exp);
 
-console.log(expenses);
+//console.log(expenses);
 
-console.log(expenses.length);
+//console.log(expenses.length);
+
+
+
+const findExpenseById = function(id){
+    const ById = expenses.find(exp => exp.id === id);
+    return ById  
+}
+
+console.log(findExpenseById(3));
+ 
+//console.log(findExpenseById(99));
 
 
 
