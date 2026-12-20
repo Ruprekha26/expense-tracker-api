@@ -53,6 +53,15 @@ console.log(findExpenseById(3));
  
 //console.log(findExpenseById(99));
 
+const tasks = [
+    { id: 1, name: "DSA", completed: true },
+    { id: 2, name: "JavaScript", completed: false },
+    { id: 3, name: "Backend", completed: true }
+];
+
+console.log(tasks);
+
+
 
 
 
